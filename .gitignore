@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+*.env
+
+# SBERT / AI Models
+# モデルファイルは絶対に含めない
+SBERT/fine_tuned_sbert_0716/
+SBERT/fine_tuned_sbert_test/
+*.bin
+*.pt
+*.pth
+
+# Jupyter Notebook
+.ipynb_checkpoints/
